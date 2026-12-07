@@ -1,0 +1,16 @@
+{
+  "voice": {
+    "provider": "kokoro",
+    "speed": 1.35,
+    "edge_voice": "en-US-AndrewNeural",
+    "kokoro_voice": "am_adam",
+    "elevenlabs_voice": "TX3LPaxmHKxFdv7VOQHJ",
+    "pitch": 1.3,
+    "pitch_mode": "smooth",
+    "pitch_after": 1.15,
+    "pitch_tempo": 1.12,
+    "tone": "clean"
+  },
+  "blender": "",
+  "render_jobs": 3
+}

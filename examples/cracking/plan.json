@@ -1,0 +1,2506 @@
+{
+ "cast": {
+  "leo": "red",
+  "dad": "dad",
+  "mom": "mom",
+  "grandma": "grandma",
+  "mayor": "mayor",
+  "jax": "jax",
+  "mia": "mia",
+  "teacher": "teacher",
+  "fogg": "fogg"
+ },
+ "alive_deg": 0.5,
+ "max_shot": 4.0,
+ "beats": [
+  {
+   "text": "In this town, everybody's cracking. Except me.",
+   "set": "park",
+   "place": {
+    "dad": [
+     0,
+     -4,
+     0
+    ],
+    "leo": [
+     -11,
+     4.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "run",
+     "to": [
+      0,
+      2.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "furious",
+     "at": "w4",
+     "keep": true
+    },
+    {
+     "who": "dad",
+     "do": "sfx",
+     "name": "crack",
+     "gain": 0.9,
+     "at": "w4"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": "w5"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w5",
+     "keep": true
+    }
+   ],
+   "followers": [
+    {
+     "leader": "dad",
+     "n": 12,
+     "cols": 4,
+     "gap": 4.2,
+     "back": 3.2,
+     "row": 3.8,
+     "gait": "run"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.6
+    ]
+   ],
+   "props": [
+    {
+     "prop": "bleachers",
+     "pos": [
+      -15,
+      -13,
+      0
+     ],
+     "yaw": 10
+    },
+    {
+     "prop": "swing_set",
+     "pos": [
+      16,
+      -12,
+      0
+     ],
+     "yaw": -20
+    },
+    {
+     "prop": "bike",
+     "pos": [
+      -7,
+      -8,
+      0
+     ],
+     "yaw": 70
+    },
+    {
+     "prop": "skateboard",
+     "pos": [
+      7,
+      -7,
+      0.05
+     ],
+     "yaw": 30
+    }
+   ],
+   "shots": [
+    {
+     "on": "dad",
+     "at": 0,
+     "size": "medium",
+     "height": "ground",
+     "az": 25,
+     "move": "push",
+     "amount": 0.12,
+     "follow": true,
+     "kick": "w4"
+    },
+    {
+     "on": "leo",
+     "at": "w5",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "move": "push",
+     "amount": 0.12
+    }
+   ],
+   "life": [
+    3,
+    2
+   ]
+  },
+  {
+   "text": "Dad cracks every morning. Mom cracks before dinner.",
+   "set": "driveway",
+   "place": {
+    "dad": [
+     -2.5,
+     1,
+     20
+    ],
+    "mom": [
+     2.5,
+     1,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "flex_r",
+     "face": "pain",
+     "at": "w1",
+     "keep": true
+    },
+    {
+     "who": "dad",
+     "do": "sfx",
+     "name": "crack",
+     "gain": 0.9,
+     "at": "w1"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "flex_l",
+     "face": "furious",
+     "at": "w5",
+     "keep": true
+    },
+    {
+     "who": "mom",
+     "do": "sfx",
+     "name": "crack",
+     "gain": 0.9,
+     "at": "w5"
+    }
+   ],
+   "props": [
+    {
+     "prop": "bike",
+     "pos": [
+      5.5,
+      -6,
+      0
+     ],
+     "yaw": -60
+    },
+    {
+     "prop": "skateboard",
+     "pos": [
+      -5,
+      -4,
+      0.05
+     ],
+     "yaw": 20
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "dad",
+      "mom"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "move": "push",
+     "amount": 0.12
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "Even Grandma cracks at the park, in front of everyone.",
+   "set": "park",
+   "place": {
+    "grandma": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "evil",
+     "at": "w2",
+     "keep": true
+    },
+    {
+     "who": "grandma",
+     "do": "sfx",
+     "name": "crack",
+     "gain": 0.9,
+     "at": "w2"
+    }
+   ],
+   "props": [
+    {
+     "prop": "bleachers",
+     "pos": [
+      -15,
+      -13,
+      0
+     ],
+     "yaw": 10
+    },
+    {
+     "prop": "swing_set",
+     "pos": [
+      16,
+      -12,
+      0
+     ],
+     "yaw": -20
+    },
+    {
+     "prop": "bike",
+     "pos": [
+      -7,
+      -8,
+      0
+     ],
+     "yaw": 70
+    },
+    {
+     "prop": "skateboard",
+     "pos": [
+      7,
+      -7,
+      0.05
+     ],
+     "yaw": 30
+    }
+   ],
+   "shots": [
+    {
+     "on": "grandma",
+     "at": 0,
+     "size": "wide",
+     "height": "chest",
+     "az": 25,
+     "move": "push",
+     "amount": 0.12,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    2,
+    3
+   ]
+  },
+  {
+   "text": "You can hear it from across town. Crack. Crack. Crack.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     1,
+     0
+    ],
+    "jax": [
+     -4,
+     0.5,
+     35
+    ],
+    "mia": [
+     4,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": "w2"
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "turn": 50,
+     "at": "w7"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w7"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w9"
+    }
+   ],
+   "sfx": [
+    [
+     "crack",
+     "w7",
+     1.0
+    ],
+    [
+     "crack",
+     "w8",
+     1.0
+    ],
+    [
+     "crack",
+     "w9",
+     1.1
+    ]
+   ],
+   "shots": [
+    {
+     "on": [
+      "jax",
+      "leo",
+      "mia"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "move": "push",
+     "amount": 0.12,
+     "punch": "w9"
+    }
+   ],
+   "life": [
+    5,
+    2
+   ],
+   "bus": "w2"
+  },
+  {
+   "text": "The louder you crack, the more famous you get. Dad cracked so loud once, the windows shook.",
+   "set": "driveway",
+   "place": {
+    "dad": [
+     0,
+     2,
+     0
+    ],
+    "mom": [
+     -4.5,
+     0,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w6",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "furious",
+     "at": "w10",
+     "keep": true
+    },
+    {
+     "who": "dad",
+     "do": "sfx",
+     "name": "crack_big",
+     "gain": 1.0,
+     "at": "w10"
+    },
+    {
+     "who": "mom",
+     "do": "shock",
+     "at": "w15"
+    }
+   ],
+   "sfx": [
+    [
+     "plate",
+     "w16",
+     0.6
+    ]
+   ],
+   "props": [
+    {
+     "prop": "bike",
+     "pos": [
+      5.5,
+      -6,
+      0
+     ],
+     "yaw": -60
+    },
+    {
+     "prop": "skateboard",
+     "pos": [
+      -5,
+      -4,
+      0.05
+     ],
+     "yaw": 20
+    }
+   ],
+   "shots": [
+    {
+     "on": "dad",
+     "at": 0,
+     "size": "medium",
+     "height": "ground",
+     "az": 15,
+     "move": "push",
+     "amount": 0.12
+    },
+    {
+     "on": [
+      "dad",
+      "mom"
+     ],
+     "at": "w10",
+     "size": "wide",
+     "height": "chest",
+     "az": 10,
+     "move": "push",
+     "amount": 0.12,
+     "shake": [
+      "w10",
+      "w16+0.60"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "The mayor cracked on live TV. Everybody clapped.",
+   "set": "park",
+   "place": {
+    "mayor": [
+     0,
+     1,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "bleachers",
+     "pos": [
+      -15,
+      -13,
+      0
+     ],
+     "yaw": 10
+    },
+    {
+     "prop": "swing_set",
+     "pos": [
+      16,
+      -12,
+      0
+     ],
+     "yaw": -20
+    },
+    {
+     "prop": "bike",
+     "pos": [
+      -7,
+      -8,
+      0
+     ],
+     "yaw": 70
+    },
+    {
+     "prop": "skateboard",
+     "pos": [
+      7,
+      -7,
+      0.05
+     ],
+     "yaw": 30
+    },
+    {
+     "prop": "microphone",
+     "name": "mic",
+     "pos": [
+      1.6,
+      2.4,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "flex_l",
+     "face": "smug",
+     "at": "w2",
+     "keep": true
+    },
+    {
+     "who": "mayor",
+     "do": "sfx",
+     "name": "crack",
+     "gain": 0.9,
+     "at": "w2"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "grin",
+     "at": "w7"
+    }
+   ],
+   "followers": [
+    {
+     "leader": "mayor",
+     "n": 10,
+     "cols": 5,
+     "gap": 4.2,
+     "back": 4,
+     "row": 3.8
+    }
+   ],
+   "not_shown": {
+    "tv": "he cracks at a press mic in front of the news cameras, not on a TV set"
+   },
+   "shots": [
+    {
+     "on": "mayor",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.12,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Even the mailman cracks on his route. Mr. Fogg cracked so hard last week, his mailbag flew across the street.",
+   "set": "school_front",
+   "place": {
+    "fogg": [
+     -2,
+     1.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "item": "mailbag",
+     "at": 0,
+     "until": "w9",
+     "arm": "down"
+    },
+    {
+     "who": "fogg",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "pain",
+     "at": "w9",
+     "keep": true
+    },
+    {
+     "who": "fogg",
+     "do": "sfx",
+     "name": "crack",
+     "gain": 0.9,
+     "at": "w9"
+    },
+    {
+     "who": "fogg",
+     "do": "throw",
+     "at": "w15",
+     "face": "furious"
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "face": "shock",
+     "at": "w17"
+    }
+   ],
+   "props": [
+    {
+     "prop": "mailbag",
+     "name": "mailbag",
+     "pos": [
+      -1.2,
+      1.2,
+      4.6
+     ],
+     "show": "w9",
+     "path": [
+      [
+       "w9",
+       -2.2,
+       1.2,
+       0,
+       4.6,
+       0
+      ],
+      [
+       "w15",
+       -1.0,
+       1.6,
+       0,
+       6.0,
+       0
+      ],
+      [
+       "w17",
+       8,
+       0.5,
+       200,
+       7.0,
+       180
+      ],
+      [
+       "w19+0.30",
+       17,
+       -1.5,
+       400,
+       0.2,
+       360
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "hit_soft",
+     "w19+0.30",
+     0.6
+    ]
+   ],
+   "not_shown": {
+    "flew": "the mailbag flies across the street after Fogg throws it (moving prop)"
+   },
+   "shots": [
+    {
+     "on": "fogg",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "move": "push",
+     "amount": 0.12
+    },
+    {
+     "on": "prop:mailbag",
+     "at": "w16",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "move": "push",
+     "amount": 0.12
+    }
+   ],
+   "life": [
+    4,
+    2
+   ],
+   "bus": "w6"
+  },
+  {
+   "text": "Me? I've tried so hard. I squeeze my eyes shut. I hold my breath. I push with everything I've got. Nothing. Not even a tiny one.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "console",
+     "pos": [
+      4.5,
+      -6.5,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "lamp",
+     "pos": [
+      -4.5,
+      -6.5,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w6",
+     "keep": true,
+     "face": "sleep"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w15",
+     "keep": true,
+     "face": "pain"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w20",
+     "keep": true,
+     "face": "sad"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "teary",
+     "at": "w24"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w20",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.3
+    },
+    {
+     "on": "leo",
+     "at": "w15",
+     "size": "close",
+     "height": "chest",
+     "az": -15,
+     "move": "push",
+     "amount": 0.12
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Dad says it skips a generation. Grandma says it skipped me.",
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     -8,
+     -10,
+     0
+    ],
+    "grandma": [
+     8,
+     -10,
+     0
+    ],
+    "leo": [
+     0,
+     -10,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "plate_stack",
+     "on": "dining_table",
+     "x": -6
+    },
+    {
+     "prop": "cookie_jar",
+     "on": "dining_table",
+     "x": 6
+    }
+   ],
+   "do": [
+    {
+     "who": "dad",
+     "do": "sit",
+     "on": "chair1",
+     "at": 0
+    },
+    {
+     "who": "grandma",
+     "do": "sit",
+     "on": "chair5",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "sit",
+     "on": "chair3",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "grandma",
+     "do": "point",
+     "xy": [
+      0,
+      -10
+     ],
+     "at": "w6"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "smug",
+     "at": "w6"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": "w9"
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "dad",
+      "leo",
+      "grandma"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "move": "push",
+     "amount": 0.12
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "At school, Jax tells everyone I've never cracked once. The whole class laughs.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     -2.5,
+     0,
+     20
+    ],
+    "leo": [
+     2.5,
+     0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      2.5,
+      0
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "grin",
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "blushing",
+     "at": "w6"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "joy",
+     "at": "w12"
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "jax",
+      "leo"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "move": "push",
+     "amount": 0.12
+    }
+   ],
+   "life": [
+    3,
+    2
+   ]
+  },
+  {
+   "text": "Even my teacher laughs. My best friend Mia says, maybe you're just not built for it.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     -3,
+     0,
+     30
+    ],
+    "mia": [
+     2.5,
+     0,
+     -30
+    ],
+    "leo": [
+     7,
+     -2.5,
+     -50
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w3",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w9",
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": "w13"
+    }
+   ],
+   "shots": [
+    {
+     "on": "teacher",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "move": "push",
+     "amount": 0.12
+    },
+    {
+     "on": "mia",
+     "at": "w7",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "move": "push",
+     "amount": 0.12
+    }
+   ],
+   "life": [
+    2,
+    3
+   ]
+  },
+  {
+   "text": "So every night, I trained. In the park. In the dark. Crack. Crack. Crack.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     -8,
+     1,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "to": [
+      0,
+      1.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "turn",
+     "yaw": 0,
+     "at": "w5"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "flex_r",
+     "face": "furious",
+     "at": "w11",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "name": "crack",
+     "gain": 0.9,
+     "at": "w11"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "flex_l",
+     "face": "furious",
+     "at": "w12",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "name": "crack",
+     "gain": 0.9,
+     "at": "w12"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "furious",
+     "at": "w13",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "name": "crack",
+     "gain": 1.1,
+     "at": "w13"
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "at": 0,
+     "size": "wide",
+     "height": "chest",
+     "az": 30,
+     "move": "push",
+     "amount": 0.12,
+     "follow": true
+    },
+    {
+     "on": "leo",
+     "at": "w11",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "move": "push",
+     "amount": 0.12
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Week one. Nothing. Week two. A little sound. Week three.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     0,
+     1,
+     0
+    ]
+   },
+   "signs": [
+    {
+     "text": "WEEK 1",
+     "over": "leo",
+     "show": 0,
+     "hide": "w3"
+    },
+    {
+     "text": "WEEK 2",
+     "over": "leo",
+     "show": "w3",
+     "hide": "w8"
+    },
+    {
+     "text": "WEEK 3",
+     "over": "leo",
+     "show": "w8"
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": 0,
+     "keep": true,
+     "face": "pain"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w2",
+     "keep": true,
+     "face": "sad"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "flex_l",
+     "face": "furious",
+     "at": "w6",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "name": "crack",
+     "gain": 0.4,
+     "at": "w6"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "furious",
+     "at": "w9",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "name": "crack",
+     "gain": 0.9,
+     "at": "w9"
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mia heard it from her house.",
+   "set": "bedroom",
+   "place": {
+    "mia": [
+     0,
+     0,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "console",
+     "pos": [
+      4.5,
+      -6.5,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "lamp",
+     "pos": [
+      -4.5,
+      -6.5,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "shock",
+     "at": "w1"
+    }
+   ],
+   "sfx": [
+    [
+     "crack",
+     0,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "at": 0,
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.12
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Week four. Mr. Fogg dropped his mailbag.",
+   "set": "school_front",
+   "place": {
+    "fogg": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "signs": [
+    {
+     "text": "WEEK 4",
+     "pos": [
+      0,
+      -2.5,
+      7.2
+     ],
+     "show": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "item": "mailbag",
+     "at": 0,
+     "until": "w4",
+     "arm": "down"
+    },
+    {
+     "who": "fogg",
+     "do": "shock",
+     "at": "w4"
+    }
+   ],
+   "props": [
+    {
+     "prop": "mailbag",
+     "name": "mailbag",
+     "pos": [
+      0.9,
+      1.6,
+      2.2
+     ],
+     "show": "w4",
+     "path": [
+      [
+       "w4",
+       0.9,
+       1.6,
+       0,
+       2.2,
+       0
+      ],
+      [
+       "w6",
+       0.9,
+       1.9,
+       30,
+       0.2,
+       80
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "crack",
+     0,
+     0.6
+    ],
+    [
+     "hit_soft",
+     "w6",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": "fogg",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "move": "push",
+     "amount": 0.12
+    }
+   ],
+   "life": [
+    4,
+    1
+   ]
+  },
+  {
+   "text": "Then the mayor made it official. The Great Crack-Off. Whoever cracks the biggest one wins the whole town.",
+   "set": "park",
+   "place": {
+    "mayor": [
+     0,
+     1,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "bleachers",
+     "pos": [
+      -15,
+      -13,
+      0
+     ],
+     "yaw": 10
+    },
+    {
+     "prop": "swing_set",
+     "pos": [
+      16,
+      -12,
+      0
+     ],
+     "yaw": -20
+    },
+    {
+     "prop": "bike",
+     "pos": [
+      -7,
+      -8,
+      0
+     ],
+     "yaw": 70
+    },
+    {
+     "prop": "skateboard",
+     "pos": [
+      7,
+      -7,
+      0.05
+     ],
+     "yaw": 30
+    },
+    {
+     "prop": "microphone",
+     "name": "mic",
+     "pos": [
+      1.5,
+      2.4,
+      0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "GREAT CRACK-OFF",
+     "pos": [
+      0,
+      -2,
+      7.6
+     ],
+     "show": "w7",
+     "size": 1.2
+    }
+   ],
+   "do": [
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "point",
+     "at": "w5",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w7",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w9",
+     "keep": true,
+     "face": "evil"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_maximize",
+     "w7",
+     0.7
+    ]
+   ],
+   "followers": [
+    {
+     "leader": "mayor",
+     "n": 12,
+     "cols": 6,
+     "gap": 4.2,
+     "back": 5,
+     "row": 3.8
+    }
+   ],
+   "shots": [
+    {
+     "on": "mayor",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.12
+    },
+    {
+     "on": "mayor",
+     "at": "w7",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "move": "push",
+     "amount": 0.12
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Everybody lined up in the park. Jax went first. A tiny crack. Dad cracked one. The crowd went wild.",
+   "set": "park",
+   "place": {
+    "jax": [
+     -2.5,
+     1.5,
+     15
+    ],
+    "dad": [
+     2.5,
+     1.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "flex_r",
+     "face": "pain",
+     "at": "w10",
+     "keep": true
+    },
+    {
+     "who": "jax",
+     "do": "sfx",
+     "name": "crack",
+     "gain": 0.35,
+     "at": "w10"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w12",
+     "keep": true,
+     "face": "blushing"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "furious",
+     "at": "w13",
+     "keep": true
+    },
+    {
+     "who": "dad",
+     "do": "sfx",
+     "name": "crack",
+     "gain": 1.0,
+     "at": "w13"
+    }
+   ],
+   "followers": [
+    {
+     "leader": "jax",
+     "n": 10,
+     "cols": 5,
+     "gap": 4.2,
+     "back": 5.5,
+     "row": 3.8
+    }
+   ],
+   "props": [
+    {
+     "prop": "bleachers",
+     "pos": [
+      -15,
+      -13,
+      0
+     ],
+     "yaw": 10
+    },
+    {
+     "prop": "swing_set",
+     "pos": [
+      16,
+      -12,
+      0
+     ],
+     "yaw": -20
+    },
+    {
+     "prop": "bike",
+     "pos": [
+      -7,
+      -8,
+      0
+     ],
+     "yaw": 70
+    },
+    {
+     "prop": "skateboard",
+     "pos": [
+      7,
+      -7,
+      0.05
+     ],
+     "yaw": 30
+    }
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "move": "push",
+     "amount": 0.12
+    },
+    {
+     "on": "dad",
+     "at": "w12",
+     "size": "medium",
+     "height": "ground",
+     "az": -15,
+     "move": "push",
+     "amount": 0.12
+    }
+   ],
+   "life": [
+    2,
+    2
+   ]
+  },
+  {
+   "text": "Grandma cracked two at once. People cried. Then the mayor stepped up. He cracked three. Everyone bowed. Nobody could beat that.",
+   "set": "park",
+   "place": {
+    "grandma": [
+     -3,
+     1.5,
+     15
+    ],
+    "mom": [
+     -7,
+     0.5,
+     35
+    ],
+    "mayor": [
+     3.5,
+     1.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "pose",
+     "pose": "flex_l",
+     "face": "evil",
+     "at": "w1",
+     "keep": true
+    },
+    {
+     "who": "grandma",
+     "do": "sfx",
+     "name": "crack",
+     "gain": 0.9,
+     "at": "w1"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "pose": "flex_r",
+     "face": "evil",
+     "at": "w2",
+     "keep": true
+    },
+    {
+     "who": "grandma",
+     "do": "sfx",
+     "name": "crack",
+     "gain": 0.9,
+     "at": "w2"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "sob",
+     "at": "w6"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w10",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "evil",
+     "at": "w14",
+     "keep": true
+    },
+    {
+     "who": "mayor",
+     "do": "sfx",
+     "name": "crack_big",
+     "gain": 0.9,
+     "at": "w14"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w16",
+     "keep": true,
+     "face": "shock"
+    }
+   ],
+   "followers": [
+    {
+     "leader": "grandma",
+     "n": 10,
+     "cols": 5,
+     "gap": 4.2,
+     "back": 6,
+     "row": 3.8
+    }
+   ],
+   "not_shown": {
+    "bowed": "the crowd bows its heads in awe (shown by their shock)"
+   },
+   "props": [
+    {
+     "prop": "bleachers",
+     "pos": [
+      -15,
+      -13,
+      0
+     ],
+     "yaw": 10
+    },
+    {
+     "prop": "swing_set",
+     "pos": [
+      16,
+      -12,
+      0
+     ],
+     "yaw": -20
+    },
+    {
+     "prop": "bike",
+     "pos": [
+      -7,
+      -8,
+      0
+     ],
+     "yaw": 70
+    },
+    {
+     "prop": "skateboard",
+     "pos": [
+      7,
+      -7,
+      0.05
+     ],
+     "yaw": 30
+    }
+   ],
+   "shots": [
+    {
+     "on": "grandma",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.12
+    },
+    {
+     "on": "mayor",
+     "at": "w10",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "move": "push",
+     "amount": 0.12
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then it was my turn. The whole town went quiet. Jax yelled, he can't do it. Even Mia looked worried.",
+   "set": "park",
+   "place": {
+    "leo": [
+     0,
+     -3,
+     0
+    ],
+    "jax": [
+     -6,
+     1,
+     15
+    ],
+    "mia": [
+     6,
+     1,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "walk",
+     "to": [
+      0,
+      1.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": "w9"
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      0,
+      1.5
+     ],
+     "at": "w11"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "evil",
+     "at": "w11"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w17",
+     "keep": true,
+     "face": "worried"
+    }
+   ],
+   "followers": [
+    {
+     "leader": "leo",
+     "n": 10,
+     "cols": 5,
+     "gap": 4.2,
+     "back": 6,
+     "row": 3.8
+    }
+   ],
+   "props": [
+    {
+     "prop": "bleachers",
+     "pos": [
+      -15,
+      -13,
+      0
+     ],
+     "yaw": 10
+    },
+    {
+     "prop": "swing_set",
+     "pos": [
+      16,
+      -12,
+      0
+     ],
+     "yaw": -20
+    },
+    {
+     "prop": "bike",
+     "pos": [
+      -7,
+      -8,
+      0
+     ],
+     "yaw": 70
+    },
+    {
+     "prop": "skateboard",
+     "pos": [
+      7,
+      -7,
+      0.05
+     ],
+     "yaw": 30
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "move": "push",
+     "amount": 0.12,
+     "follow": true
+    },
+    {
+     "on": [
+      "jax",
+      "leo",
+      "mia"
+     ],
+     "at": "w10",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "move": "push",
+     "amount": 0.12
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I closed my eyes. I thought about every night in the dark. Crack. Crack. Crack.",
+   "set": "park",
+   "place": {
+    "leo": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "bleachers",
+     "pos": [
+      -15,
+      -13,
+      0
+     ],
+     "yaw": 10
+    },
+    {
+     "prop": "swing_set",
+     "pos": [
+      16,
+      -12,
+      0
+     ],
+     "yaw": -20
+    },
+    {
+     "prop": "bike",
+     "pos": [
+      -7,
+      -8,
+      0
+     ],
+     "yaw": 70
+    },
+    {
+     "prop": "skateboard",
+     "pos": [
+      7,
+      -7,
+      0.05
+     ],
+     "yaw": 30
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sleep",
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "think",
+     "at": "w5",
+     "keep": true,
+     "face": "sleep"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "flex_r",
+     "face": "furious",
+     "at": "w12",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "name": "crack",
+     "gain": 0.9,
+     "at": "w12"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "flex_l",
+     "face": "furious",
+     "at": "w13",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "name": "crack",
+     "gain": 0.9,
+     "at": "w13"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "furious",
+     "at": "w14",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "name": "crack",
+     "gain": 1.1,
+     "at": "w14"
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "at": 0,
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "move": "push",
+     "amount": 0.35
+    },
+    {
+     "on": "leo",
+     "at": "w12",
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "move": "push",
+     "amount": 0.12
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I gave it everything I had. Crack. The ground shook.",
+   "set": "park",
+   "place": {
+    "leo": [
+     0,
+     1.5,
+     0
+    ],
+    "dad": [
+     -5,
+     -1,
+     20
+    ],
+    "jax": [
+     5,
+     -1,
+     -20
+    ]
+   },
+   "props": [
+    {
+     "prop": "bleachers",
+     "pos": [
+      -15,
+      -13,
+      0
+     ],
+     "yaw": 10
+    },
+    {
+     "prop": "swing_set",
+     "pos": [
+      16,
+      -12,
+      0
+     ],
+     "yaw": -20
+    },
+    {
+     "prop": "bike",
+     "pos": [
+      -7,
+      -8,
+      0
+     ],
+     "yaw": 70
+    },
+    {
+     "prop": "skateboard",
+     "pos": [
+      7,
+      -7,
+      0.05
+     ],
+     "yaw": 30
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "furious",
+     "at": "w6",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "name": "crack_big",
+     "gain": 1.3,
+     "at": "w6"
+    },
+    {
+     "who": "dad",
+     "do": "fall_back",
+     "at": "w8"
+    },
+    {
+     "who": "jax",
+     "do": "fall",
+     "at": "w9"
+    }
+   ],
+   "not_shown": {
+    "gave": "gave it his all (effort); nothing is handed over"
+   },
+   "shots": [
+    {
+     "on": [
+      "dad",
+      "leo",
+      "jax"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "move": "push",
+     "amount": 0.12,
+     "kick": "w6",
+     "shake": [
+      "w6",
+      "w9+0.50"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The whole statue split right in half. Silence. Then everybody screamed.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -3.5,
+     2.5,
+     25
+    ]
+   },
+   "props": [
+    {
+     "prop": "bleachers",
+     "pos": [
+      -15,
+      -13,
+      0
+     ],
+     "yaw": 10
+    },
+    {
+     "prop": "swing_set",
+     "pos": [
+      16,
+      -12,
+      0
+     ],
+     "yaw": -20
+    },
+    {
+     "prop": "bike",
+     "pos": [
+      -7,
+      -8,
+      0
+     ],
+     "yaw": 70
+    },
+    {
+     "prop": "skateboard",
+     "pos": [
+      7,
+      -7,
+      0.05
+     ],
+     "yaw": 30
+    },
+    {
+     "prop": "statue_broken",
+     "name": "statue",
+     "pos": [
+      2.5,
+      -2.5,
+      0
+     ],
+     "scale": 1.3
+    },
+    {
+     "prop": "fallen_slab",
+     "name": "rock",
+     "pos": [
+      9,
+      -4,
+      0
+     ],
+     "scale": 0.5,
+     "yaw": 30
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0,
+     "keep": true,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "scream",
+     "at": "w10"
+    }
+   ],
+   "followers": [
+    {
+     "leader": "leo",
+     "n": 12,
+     "cols": 6,
+     "gap": 4.2,
+     "back": 9,
+     "row": 3.8
+    }
+   ],
+   "sfx": [
+    [
+     "crack_big",
+     0,
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "on": "prop:statue",
+     "at": 0,
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "move": "push",
+     "amount": 0.12
+    },
+    {
+     "on": "leo",
+     "at": "w7",
+     "size": "medium",
+     "height": "chest",
+     "az": -35,
+     "move": "push",
+     "amount": 0.12
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Yeah. In this town, we crack rocks. With our bare hands. What did you think?",
+   "set": "park",
+   "place": {
+    "leo": [
+     -1.5,
+     2.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "bleachers",
+     "pos": [
+      -15,
+      -13,
+      0
+     ],
+     "yaw": 10
+    },
+    {
+     "prop": "swing_set",
+     "pos": [
+      16,
+      -12,
+      0
+     ],
+     "yaw": -20
+    },
+    {
+     "prop": "bike",
+     "pos": [
+      -7,
+      -8,
+      0
+     ],
+     "yaw": 70
+    },
+    {
+     "prop": "skateboard",
+     "pos": [
+      7,
+      -7,
+      0.05
+     ],
+     "yaw": 30
+    },
+    {
+     "prop": "statue_broken",
+     "name": "statue",
+     "pos": [
+      4,
+      -3,
+      0
+     ],
+     "scale": 1.3
+    },
+    {
+     "prop": "fallen_slab",
+     "name": "rocks",
+     "pos": [
+      -8,
+      -5,
+      0
+     ],
+     "scale": 0.5,
+     "yaw": -20
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hips",
+     "at": 0,
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w9",
+     "keep": true,
+     "face": "grin"
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "xy": [
+      -1.5,
+      14
+     ],
+     "at": "w11"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sus",
+     "at": "w11"
+    }
+   ],
+   "not_shown": {
+    "hands": "bare hands = he flexes his arms; nothing is handed over"
+   },
+   "shots": [
+    {
+     "on": "leo",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "move": "push",
+     "amount": 0.12
+    },
+    {
+     "on": "leo",
+     "at": "w11",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "move": "push",
+     "amount": 0.12
+    }
+   ],
+   "life": [
+    2,
+    2
+   ]
+  }
+ ]
+}
