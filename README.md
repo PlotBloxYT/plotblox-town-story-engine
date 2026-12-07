@@ -1,7 +1,8 @@
 # Town Story Engine: PlotBlox edition
 
-> **This is PlotBlox's copy of [Town Story Engine](#credit)**, the free open-source project, with our tweaks built
-> in. Follow the steps below exactly the same way; you get our voice and style automatically.
+> **This is PlotBlox's copy of [Town Story Engine](https://github.com/CocajolaOffical/town-story-engine)** by
+> **CocajolaOffical**, the free open-source project, with our tweaks built in. All the real work (the engine, the
+> characters, the sets, the animation) is theirs: go star the original! Follow the steps below exactly the same way; you get our voice and style automatically.
 >
 > **What we changed:**
 > - **The voice:** the free offline Kokoro voice `am_adam`, sped up and pitched up (smooth pitch shift, clean tone,
@@ -14,8 +15,10 @@
 >   upload pack (titles, description, thumbnail, pinned comment).
 > - **A full example:** our first video, "Everybody's Cracking", in `examples/cracking/`.
 >
-> <a name="credit"></a>**Credit:** the engine itself is by the Town Story Engine contributors (MIT License, see
-> `LICENSE`). We only changed the voice settings, the skills and the examples.
+> **Credit:** the original is
+> [github.com/CocajolaOffical/town-story-engine](https://github.com/CocajolaOffical/town-story-engine), by
+> CocajolaOffical and the Town Story Engine contributors (MIT License, see `LICENSE`). We only changed the voice
+> settings, the skills, the shot length and the examples.
 
 Make **"In this town..."** story videos: the vertical Roblox-style Shorts where a weird rule runs a whole town.
 Blocky characters in real Roblox clothing, bouncy animation, a narrator, one-word captions, fast cuts. You
