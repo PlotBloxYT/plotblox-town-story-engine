@@ -38,9 +38,12 @@ python make_video.py cast                            who can be in a video (pict
 python make_video.py new <name> --text "script..."   start a video
 python make_video.py voice <name> --target <sec>     narration (free voice by default) + word timings
 python make_video.py check <name>                    finds staging problems: fix every one
+python make_video.py proof <name>                    one quick still per shot (~15 s) -> <clip>/proof.jpg
+python make_video.py animcheck <name>                questions the animation + stills at each action -> animproof.jpg
 python make_video.py preview <name>                  quick low-res render + contact sheets to look at
 python make_video.py final <name>                    full 1080x1920 -> bounce/clips/<name>/out.mp4
 python new_character.py ...                          make a character (see CHARACTERS.md)
+python snx/run.py <name> new|voice|build|stills|frames|finish   Snx mode: realistic Blender town + our cast (plotblox-video section 8)
 ```
 
 ## Rules for every video (the house style)
@@ -67,5 +70,6 @@ Full rules: **bounce/STORY_PIPELINE.md**. Read it before staging a video. The ma
 | `bounce/STORY_PIPELINE.md` | all staging rules, sets, verbs, props, checks |
 | `bounce/tools/plan_story.py` | plan.json format (docstring) -> animated segments |
 | `bounce/render/`, `bounce/render/setlib/` | sets (built-in and saved) |
+| `snx/` | Snx mode: the Snx style skills (MIT), `pb_bridge.py` (our cast + Roblox clips on the Snx rig), `pb_world.py`, `run.py` |
 | `examples/demo/` | the smallest complete example (script.txt + plan.json) |
 | `assets/` | characters, set models, sounds, textures, fonts |

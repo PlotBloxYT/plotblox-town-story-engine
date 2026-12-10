@@ -20,3 +20,10 @@ voice_demos/
 assets/sfx_user/huss*
 scripts/0*.md
 scripts/tutorial*
+
+# Remotion packages (install with: corepack pnpm@9.15.0 install --config.node-linker=hoisted, in remotion/)
+remotion/node_modules/
+
+# Snx mode: this PC's download folders, and the renders
+snx/snx_config.json
+snx/projects/

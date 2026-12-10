@@ -1,0 +1,14 @@
+{
+  "name": "plotblox-remotion",
+  "private": true,
+  "description": "2D finishing layer for town-story videos: captions, stickers, transitions over Blender frames",
+  "scripts": {
+    "render": "remotion render src/index.ts Short"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.300",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.300"
+  }
+}
