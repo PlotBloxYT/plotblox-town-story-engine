@@ -1,0 +1,12 @@
+{
+ "project_dir": "",
+ "assets_dir": "",
+ "blender": "",
+ "ffmpeg": "",
+ "gpu": "auto",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "textures_dir": "",
+ "hdri_dir": ""
+}
