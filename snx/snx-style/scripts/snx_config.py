@@ -141,12 +141,15 @@ def _index():
     """name (lower case) -> [paths] for every file and folder inside assets_dir. Built once."""
     global _INDEX
     if _INDEX is None:
+        # PlotBlox edit (2026-12-17): also search snx/assets, where the repo ships the CC0 animation packs
+        bundled = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "assets"))
+        roots = (_norm(get("assets_dir", "")), bundled)       # get() may (re)load the config: read it first
         _INDEX = {}
-        root = _norm(get("assets_dir", ""))
-        if root and os.path.isdir(root):
-            for d, dirs, files in os.walk(root):
-                for n in dirs + files:
-                    _INDEX.setdefault(n.lower(), []).append(os.path.join(d, n))
+        for root in roots:
+            if root and os.path.isdir(root):
+                for d, dirs, files in os.walk(root):
+                    for n in dirs + files:
+                        _INDEX.setdefault(n.lower(), []).append(os.path.join(d, n))
     return _INDEX
 
 

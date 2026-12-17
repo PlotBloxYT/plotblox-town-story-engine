@@ -107,7 +107,7 @@ if profile.startswith("eevee"):
     except TypeError:
         r.engine = 'BLENDER_EEVEE'         # Blender 5.x
     e = sc.eevee
-    e.taa_render_samples = 16 if profile == "eevee" else 48
+    e.taa_render_samples = {"eevee": 16, "eevee8": 8}.get(profile, 48)
     for k, v in (("use_raytracing", True), ("use_shadows", True), ("shadow_ray_count", 1), ("shadow_step_count", 6),
                  ("use_fast_gi", True), ("fast_gi_method", 'GLOBAL_ILLUMINATION'), ("use_volumetric_shadows", False)):
         try:

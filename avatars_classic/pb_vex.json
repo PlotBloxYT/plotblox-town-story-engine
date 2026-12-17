@@ -1,0 +1,20 @@
+{
+  "name": "pb_vex",
+  "role": "Vex, the rebel (flame jacket, chains)",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#F5CDB0",
+    "torso": "#F5CDB0",
+    "left_arm": "#F5CDB0",
+    "right_arm": "#F5CDB0",
+    "left_leg": "#F5CDB0",
+    "right_leg": "#F5CDB0"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    10154313766,
+    95848089772705
+  ],
+  "shirt": "assets/clothes_pb/pb_vex_shirt.png",
+  "pants": "assets/clothes_pb/pb_vex_pants.png"
+}

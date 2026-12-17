@@ -1,0 +1,19 @@
+{
+  "name": "mom_g",
+  "role": "Mom (gravity story): brown hair, pink sweater, blue jeans",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#EDBE98",
+    "torso": "#EDBE98",
+    "left_arm": "#EDBE98",
+    "right_arm": "#EDBE98",
+    "left_leg": "#EDBE98",
+    "right_leg": "#EDBE98"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    10154313766
+  ],
+  "shirt": 5758521776,
+  "pants": 4158128641
+}

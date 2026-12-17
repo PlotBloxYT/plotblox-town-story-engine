@@ -1,0 +1,19 @@
+{
+  "name": "pb_kai",
+  "role": "Kai, the hero (black zip hoodie)",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#F5CDB0",
+    "torso": "#F5CDB0",
+    "left_arm": "#F5CDB0",
+    "right_arm": "#F5CDB0",
+    "left_leg": "#F5CDB0",
+    "right_leg": "#F5CDB0"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    78195816190825
+  ],
+  "shirt": "assets/clothes_pb/pb_kai_shirt.png",
+  "pants": "assets/clothes_pb/pb_kai_pants.png"
+}

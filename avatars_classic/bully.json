@@ -1,0 +1,19 @@
+{
+  "name": "bully",
+  "role": "school bully",
+  "height": 1.08,
+  "body_colors": {
+    "head": "#E0AC86",
+    "torso": "#E0AC86",
+    "left_arm": "#E0AC86",
+    "right_arm": "#E0AC86",
+    "left_leg": "#E0AC86",
+    "right_leg": "#E0AC86"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    78195816190825
+  ],
+  "shirt": 111535754004816,
+  "pants": 3890514537
+}

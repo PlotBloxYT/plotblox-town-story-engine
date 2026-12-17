@@ -1,0 +1,17 @@
+{
+  "name": "drgoon",
+  "role": "villain Dr. Goon (mad scientist)",
+  "height": 1.15,
+  "body_colors": {
+    "head": "#4B974B",
+    "torso": "#4B974B",
+    "left_arm": "#4B974B",
+    "right_arm": "#4B974B",
+    "left_leg": "#4B974B",
+    "right_leg": "#4B974B"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [],
+  "shirt": 157847584,
+  "pants": 10270598376
+}

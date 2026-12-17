@@ -66,6 +66,9 @@ Just talk to Claude:
 
 Your finished video appears at `bounce/clips/<name>/out.mp4` (1080x1920, ready for Shorts / TikTok / Reels).
 
+**Want the realistic-town look?** Say *"make it in Snx style"*. Snx mode puts the same cast in a textured Blender
+town with a real sky and a camera that keeps moving. Step-by-step guide: [`snx/GUIDE.md`](snx/GUIDE.md).
+
 ---
 
 ## Free vs paid options
