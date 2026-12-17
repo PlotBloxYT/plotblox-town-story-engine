@@ -1,0 +1,19 @@
+{
+  "name": "officer",
+  "role": "police officer",
+  "height": 1.15,
+  "body_colors": {
+    "head": "#A0704B",
+    "torso": "#A0704B",
+    "left_arm": "#A0704B",
+    "right_arm": "#A0704B",
+    "left_leg": "#A0704B",
+    "right_leg": "#A0704B"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    63690008
+  ],
+  "shirt": 11871465972,
+  "pants": 5330985959
+}

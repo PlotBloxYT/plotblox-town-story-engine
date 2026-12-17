@@ -50,9 +50,11 @@ def item(value):
     if str(value).isdigit():
         return int(value)
     path = os.path.abspath(value)
+    if path.startswith(ROOT + os.sep):          # keep specs free of local folder names (shared on GitHub)
+        rel = os.path.relpath(path, ROOT).replace(os.sep, "/")
     if not os.path.exists(path):
         sys.exit("Can't find the picture %s" % value)
-    return path
+    return rel if path.startswith(ROOT + os.sep) else path
 
 
 def main():

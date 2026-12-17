@@ -78,6 +78,8 @@ def build(spec_path, out_root=None):
     def template(asset, key):
         if not asset:
             return None
+        if isinstance(asset, str) and not os.path.isabs(asset):   # paths in specs are relative to this folder
+            asset = os.path.join(os.path.dirname(os.path.abspath(__file__)), asset)
         if isinstance(asset, str) and os.path.exists(asset):      # your own template picture (.png)
             return open(asset, "rb").read()
         root = rbxm.load(fetch.fetch(asset))[0]

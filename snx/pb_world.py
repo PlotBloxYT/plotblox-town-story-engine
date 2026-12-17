@@ -100,6 +100,9 @@ def camera_check(cams):
             print("autofix failed", e)
         iss, summ = mod_camqa.check_camera(cm, fa, fb, subjects=None, step=3)
         print("CAMQA", cm.name, "errors", summ.get("errors"), "warnings", summ.get("warnings"))
+        for it in (iss or [])[:4]:
+            if (it.get("severity") if isinstance(it, dict) else "") != "info":
+                print("CAMQA  ", cm.name, str(it)[:220])
         bad += summ.get("errors", 0) or 0
     print("CAMQA TOTAL ERRORS", bad)
     return bad

@@ -1,0 +1,20 @@
+{
+  "name": "coach",
+  "role": "gym coach",
+  "height": 1.15,
+  "body_colors": {
+    "head": "#E0AC86",
+    "torso": "#E0AC86",
+    "left_arm": "#E0AC86",
+    "right_arm": "#E0AC86",
+    "left_leg": "#E0AC86",
+    "right_leg": "#E0AC86"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    15280099803,
+    86095903432829
+  ],
+  "shirt": 18454240818,
+  "pants": 5503593929
+}

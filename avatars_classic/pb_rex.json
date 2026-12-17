@@ -1,0 +1,23 @@
+{
+  "name": "pb_rex",
+  "role": "Rex, smart team captain (varsity R)",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#F5CDB0",
+    "torso": "#F5CDB0",
+    "left_arm": "#F5CDB0",
+    "right_arm": "#F5CDB0",
+    "left_leg": "#F5CDB0",
+    "right_leg": "#F5CDB0"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    106533599599015,
+    82104552249669
+  ],
+  "shirt": "assets/clothes_pb/pb_rex_shirt.png",
+  "pants": "assets/clothes_pb/pb_rex_pants.png",
+  "face_extras": [
+    "glasses"
+  ]
+}

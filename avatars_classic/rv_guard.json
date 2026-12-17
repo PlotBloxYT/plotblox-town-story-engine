@@ -1,0 +1,17 @@
+{
+  "name": "rv_guard",
+  "role": "Air Bank guard (black helmet head, red visor face)",
+  "height": 1.28,
+  "body_colors": {
+    "head": "#16161a",
+    "torso": "#16161a",
+    "left_arm": "#16161a",
+    "right_arm": "#16161a",
+    "left_leg": "#16161a",
+    "right_leg": "#16161a"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [],
+  "shirt": "assets/clothes_pb/rv_guard_shirt.png",
+  "pants": "assets/clothes_pb/rv_guard_pants.png"
+}

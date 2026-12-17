@@ -1,0 +1,19 @@
+{
+  "name": "gamer",
+  "role": "gamer kid",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#8D5A3B",
+    "torso": "#8D5A3B",
+    "left_arm": "#8D5A3B",
+    "right_arm": "#8D5A3B",
+    "left_leg": "#8D5A3B",
+    "right_leg": "#8D5A3B"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    71242032892085
+  ],
+  "shirt": 10837896774,
+  "pants": 5503593929
+}

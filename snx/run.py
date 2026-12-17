@@ -82,6 +82,8 @@ def main():
     ap.add_argument("text", nargs="?")
     ap.add_argument("--pause-before", nargs="*", default=[])
     ap.add_argument("--every", type=int, default=85)
+    ap.add_argument("--upto", type=float, default=0, help="frames: render only the first N seconds")
+    ap.add_argument("--frames", default="", help="stills: comma frame list (e.g. the middle of every shot)")
     ap.add_argument("--pct", type=int, default=50)
     ap.add_argument("--profile", default="preview")
     ap.add_argument("--hi", default="", help="comma words drawn big and yellow in the captions")
@@ -131,12 +133,13 @@ def main():
         if os.path.isdir(out):
             shutil.rmtree(out)
         end = scene_end(p)
-        fs = list(range(max(1, a.every // 2), end + 1, a.every))
-        run_blender([blend, "-P", os.path.join(SCRIPTS, "render_frames.py"), "--", str(fs[0]), str(fs[-1]), str(a.every),
-                     out, "preview", "50"])
+        fs = [int(x) for x in a.frames.split(",")] if a.frames else list(range(max(1, a.every // 2), end + 1, a.every))
+        for f in fs:                                   # any frame list (e.g. one per shot), not only an even step
+            run_blender([blend, "-P", os.path.join(SCRIPTS, "render_frames.py"), "--", str(f), str(f), "1", out, "preview", "50"])
         sheet(out, fs, os.path.join(out, "sheet.jpg"))
     elif a.step == "frames":
-        run_blender([blend, "-P", os.path.join(SCRIPTS, "render_frames.py"), "--", "1", str(scene_end(p)), "1",
+        last = scene_end(p) if not a.upto else min(scene_end(p), int(round(a.upto * json.load(open(CFG)).get("fps", 60))))
+        run_blender([blend, "-P", os.path.join(SCRIPTS, "render_frames.py"), "--", "1", str(last), "1",
                      os.path.join(p, "frames"), a.profile, str(a.pct)])
         print("frames ->", os.path.join(p, "frames"))
     elif a.step == "finish":
@@ -151,6 +154,7 @@ def main():
         hi = {w.strip().lower() for w in a.hi.split(",") if w.strip()}
         words = json.load(open(os.path.join(p, "timeline_words.json")))
         caps = []
+        words = [w for w in words if w["start"] < dur - 0.1]      # a partial render: only the words it covers
         for i, w in enumerate(words):
             t1 = words[i + 1]["start"] if i + 1 < len(words) else min(dur, w["end"] + 0.9)
             text = w["word"].lower()

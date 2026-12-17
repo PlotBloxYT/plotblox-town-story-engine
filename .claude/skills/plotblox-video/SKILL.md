@@ -417,9 +417,12 @@ the PlotBlox rules. Use Snx mode when the user wants the "realistic game world" 
 (`make_video.py`) stays for Riverview City sets and fast plan.json videos. **PlotBlox rules still win** (calm 3-4 s
 cuts, our Adam voice, one signature sound, the format in section 1).
 
+**Full how-to for people: `snx/GUIDE.md`** (keep it in sync when this section changes).
+
 **One-time setup (already done on this PC):**
-- Downloads: Roblox Starter Rigs + HD Faces (SoftGB, free, never re-share), Quaternius UAL 1+2, KayKit animations,
-  ambientCG 2K textures, Poly Haven skies. Their folders go in `snx/snx_config.json` (gitignored: local paths).
+- Bundled in the repo (CC0, 2026-12-17): Quaternius UAL 1+2 and KayKit animations in `snx/assets/anims` (found
+  automatically). Downloads: Roblox Starter Rigs + HD Faces (SoftGB, free, never re-share), ambientCG 2K
+  textures, Poly Haven skies. Their folders go in `snx/snx_config.json` (gitignored: local paths).
   `python -I snx/snx-style/scripts/setup_check.py snx/snx_config.json` lists anything missing, with links.
 - Scan new downloads first (zip listing: no .exe/.bat/.ps1/.py; open .blend files only with `--disable-autoexec`).
 

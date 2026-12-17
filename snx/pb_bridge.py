@@ -110,6 +110,15 @@ def _chan(arm, f):
     return _STATE[arm.name]["keys"].setdefault(f, {})
 
 
+def _grid(f0, f1, step):
+    """key frames on ONE shared grid (odd frames when step is 2). Before 2026-12-11 each clip/offset keyed from its
+    own start frame: a clip starting on an even frame landed between another clip's keys, and bake() then wrote
+    half-empty poses on alternating frames (a laugh that vanished on every other frame, legs snapping)."""
+    a = f0 if (f0 - 1) % step == 0 else f0 + (step - (f0 - 1) % step)
+    out = list(range(a, f1 + 1, step))
+    return out or [a]
+
+
 def play(arm, clip, f0, f1=None, speed=1.0, offset=0.0, weight=1.0, only=None, step=2):
     """Roblox clip on our joints from frame f0 (loops until f1 if given). only: groups like ["head","larm"]."""
     st = _STATE[arm.name]
@@ -120,7 +129,7 @@ def play(arm, clip, f0, f1=None, speed=1.0, offset=0.0, weight=1.0, only=None, s
     loop = d.get("loop", True) or f1 is not None
     fps = bpy.context.scene.render.fps
     f1 = f1 if f1 is not None else f0 + int(round(L / speed * fps))
-    for f in list(range(f0, f1 + 1, step)) + [f1]:
+    for f in _grid(f0, f1, step):
         u = (f - f0) / fps * speed + offset
         u = (u % L) if loop else min(u, L)
         vals = rbxclip.pose_at(clip, u)
@@ -134,7 +143,7 @@ def play(arm, clip, f0, f1=None, speed=1.0, offset=0.0, weight=1.0, only=None, s
 
 def add(arm, f0, f1, offsets, ease=8, osc=None, step=2):
     """add channel offsets (degrees) over f0..f1, eased in/out; osc {channel: (amp, period_frames, phase)}."""
-    for f in list(range(f0, f1 + 1, step)) + [f1]:
+    for f in _grid(f0, f1, step):
         w = 1.0 if ease <= 0 else max(0.0, min(1.0, (f - f0) / ease, (f1 - f) / ease))
         w = w * w * (3 - 2 * w)
         ch = _chan(arm, f)

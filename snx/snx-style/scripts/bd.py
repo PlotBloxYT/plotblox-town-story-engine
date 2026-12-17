@@ -738,6 +738,10 @@ def face_chain(mat, faces, face_scale=0.8):
     base.image = imgs[0]
     base.extension = 'CLIP'
     vin = [l for l in nt.links if l.to_socket == base.inputs["Vector"]]
+    if not vin:            # PlotBlox heads use the default UV with no link: make it explicit (2026-12-10)
+        uv = nt.nodes.new("ShaderNodeTexCoord")
+        nt.links.new(uv.outputs["UV"], base.inputs["Vector"])
+        vin = [l for l in nt.links if l.to_socket == base.inputs["Vector"]] if face_scale != 1.0 else []
     if vin:
         mp_ = nt.nodes.new("ShaderNodeMapping"); mp_.name = "FaceScale"
         mp_.inputs["Scale"].default_value = (face_scale, face_scale, 1.0)
